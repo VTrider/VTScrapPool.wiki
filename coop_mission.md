@@ -22,6 +22,7 @@ Constant for the default enemy team.
 function coop_mission:change_state(new_state: any) -> nil
 ```
 Synchronized, host authoritative state change. Returns nil due to being used over the net, we can't return self since it's an enormous table.
+Overrides the mission class method.
 
 ```lua
 function coop_mission:set_spawn_direction(player: integer, direction: vector) -> nil
