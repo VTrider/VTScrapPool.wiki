@@ -1,5 +1,12 @@
 # Cinematic Module
 
+Protected wrappers for the stock
+cinematic functions that
+additionally hide your scoreboard
+in multiplayer.
+
+## Functions
+
 ```lua
 function try_ready() -> boolean
 ```
