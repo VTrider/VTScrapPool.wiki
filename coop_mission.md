@@ -10,7 +10,7 @@ This class extends the base mission class and adds special methods for multiplay
 
 Inheritance tree: coop_mission : mission, object
 
-## Member Variables
+### Member Variables
 ```lua
 coop_mission.enemy_team: integer
 ```
