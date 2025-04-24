@@ -22,7 +22,7 @@ Creates or gets the mission instance.
 
 ## mission class
 
-This class is the base for coop_mission and contains the basic state machine methods.
+This class is the base for coop_mission and contains the basic state machine methods. The setup methods like state and event listener definitions should be used loose in the script, that is pre-Start(), since most things get initialized in Start() under the hood, so they need to be defined beforehand.
 
 Inheritance Tree: mission : object
 
