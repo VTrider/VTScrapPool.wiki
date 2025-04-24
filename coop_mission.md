@@ -19,7 +19,7 @@ Makes a coop mission instance with the given team.
 ## coop_mission class
 This class extends the base mission class and adds special methods for multiplayer synchronization.
 
-Inheritance tree: coop_mission : mission, object
+Inheritance Tree: coop_mission : mission, object
 
 ### Member Variables
 ```lua
