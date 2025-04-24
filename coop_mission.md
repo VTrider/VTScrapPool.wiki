@@ -1,5 +1,16 @@
 # Coop Mission Module
 
+Multiplayer safe wrapper for
+missions. Automatically handles
+synchronization.
+
+Required Event Handlers:
+- Start()
+- Update(dt)
+- CreateObject(h)
+
+## Functions
+
 ```lua
 function make_coop(team: team) -> coop_mission
 ```
